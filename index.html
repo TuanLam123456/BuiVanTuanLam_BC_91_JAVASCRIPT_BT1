@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="/css/styles.css" />
+    <title>Bài tập JS1</title>
+  </head>
+
+  <body>
+    <div class="container py-5">
+      <div class="card">
+        <div class="card-body">
+          <div class="d-flex align-items-start">
+            <div
+              class="nav flex-column nav-pills me-3 w-25"
+              id="v-pills-tab"
+              role="tablist"
+              aria-orientation="vertical"
+            >
+              <button
+                class="nav-link active"
+                id="v-pills-cau1-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#v-pills-cau1"
+                type="button"
+                role="tab"
+                aria-controls="v-pills-cau1"
+                aria-selected="true"
+              >
+                Câu 1
+              </button>
+              <button
+                class="nav-link"
+                id="v-pills-cau2-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#v-pills-cau2"
+                type="button"
+                role="tab"
+                aria-controls="v-pills-cau2"
+                aria-selected="false"
+              >
+                Câu 2
+              </button>
+              <button
+                class="nav-link"
+                id="v-pills-cau3-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#v-pills-cau3"
+                type="button"
+                role="tab"
+                aria-controls="v-pills-cau3"
+                aria-selected="false"
+              >
+                Câu 3
+              </button>
+              <button
+                class="nav-link"
+                id="v-pills-cau4-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#v-pills-cau4"
+                type="button"
+                role="tab"
+                aria-controls="v-pills-cau4"
+                aria-selected="false"
+              >
+                Câu 4
+              </button>
+              <button
+                class="nav-link"
+                id="v-pills-cau5-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#v-pills-cau5"
+                type="button"
+                role="tab"
+                aria-controls="v-pills-cau5"
+                aria-selected="false"
+              >
+                Câu 5
+              </button>
+            </div>
+            <div class="tab-content w-75" id="v-pills-tabContent">
+              <div
+                class="tab-pane fade show active"
+                id="v-pills-cau1"
+                role="tabpanel"
+                aria-labelledby="v-pills-cau1-tab"
+                tabindex="0"
+              >
+                <!-- Câu 1 -->
+                <section class="cau1">
+                  <h1 class="text-center">Câu 1: Tính tiền lương nhân viên</h1>
+                  <img src="/img/cau1.png" alt="cau1" class="object-fit-cover w-100 mt-2 mb-2">
+                  <form id="cau1">
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="L1N"
+                      placeholder="Lương 1 ngày"
+                    />
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="SNL"
+                      placeholder="Số ngày làm"
+                    />
+                    <button
+                      class="btn btn-outline-success mb-2 d-block mx-auto"
+                      type="submit"
+                      id="XKQ1"
+                    >
+                      Kết quả
+                    </button>
+                  </form>
+                  <div class="alert alert-success w-50 mx-auto" id="KQ1"></div>
+                </section>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="v-pills-cau2"
+                role="tabpanel"
+                aria-labelledby="v-pills-cau2-tab"
+                tabindex="0"
+              >
+                <!-- Câu 2 -->
+                <section class="cau2">
+                  <h1 class="text-center">Câu 2: Tính giá trị trung bình</h1>
+                  <img src="/img/cau2.png" alt="cau2" class="object-fit-cover w-100 mt-2 mb-2">
+                  <form id="cau2">
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="S1"
+                      placeholder="Số thứ 1"
+                    /><input
+                      type="text"
+                      class="form-control mb-2"
+                      id="S2"
+                      placeholder="Số thứ 2"
+                    /><input
+                      type="text"
+                      class="form-control mb-2"
+                      id="S3"
+                      placeholder="Số thứ 3"
+                    /><input
+                      type="text"
+                      class="form-control mb-2"
+                      id="S4"
+                      placeholder="Số thứ 4"
+                    /><input
+                      type="text"
+                      class="form-control mb-2"
+                      id="S5"
+                      placeholder="Số thứ 5"
+                    />
+                    <button
+                      class="btn btn-outline-success mb-2 d-block mx-auto"
+                      type="submit"
+                      id="XKQ2"
+                    >
+                      Kết quả
+                    </button>
+                  </form>
+                  <div class="alert alert-success w-50 mx-auto" id="KQ2"></div>
+                </section>
+              </div>
+
+              <div
+                class="tab-pane fade"
+                id="v-pills-cau3"
+                role="tabpanel"
+                aria-labelledby="v-pills-cau3-tab"
+                tabindex="0"
+              >
+                <!-- Câu 3 -->
+                <section class="cau3">
+                  <h1 class="text-center">Câu 3: Quy đổi tiền</h1>
+                  <img src="/img/cau3.png" alt="cau3" class="object-fit-cover w-100 mt-2 mb-2">
+                  <form id="cau3">
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="Dollar"
+                      placeholder="$"
+                    />
+                    <button
+                      class="btn btn-outline-success mb-2 d-block mx-auto"
+                      type="submit"
+                      id="XKQ3"
+                    >
+                      Kết quả
+                    </button>
+                  </form>
+                  <div class="alert alert-success w-50 mx-auto" id="KQ3"></div>
+                </section>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="v-pills-cau4"
+                role="tabpanel"
+                aria-labelledby="v-pills-cau4-tab"
+                tabindex="0"
+              >
+                <!-- Câu 4 -->
+                <section class="cau4">
+                  <h1 class="text-center">Câu 4: Tính diện tích, chu vi HCN</h1>
+                  <img src="/img/cau4.png" alt="cau4" class="object-fit-cover w-100 mt-2 mb-2">
+                  <form id="cau4">
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="CD"
+                      placeholder="chiều dài"
+                    />
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="CR"
+                      placeholder="chiều dài"
+                    />
+                    <button
+                      class="btn btn-outline-success mb-2 d-block mx-auto"
+                      type="submit"
+                      id="XKQ4"
+                    >
+                      Kết quả
+                    </button>
+                  </form>
+                  <div class="alert alert-success w-50 mx-auto" id="KQ4"></div>
+                </section>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="v-pills-cau5"
+                role="tabpanel"
+                aria-labelledby="v-pills-cau5-tab"
+                tabindex="0"
+              >
+                <!-- Câu 5 -->
+                <section class="cau5">
+                  <h1 class="text-center">Câu 5: Tính tổng 2 ký số</h1>
+                  <img src="/img/cau5.png" alt="cau5" class="object-fit-cover w-100 mt-2 mb-2">
+                  <form id="cau5">
+                    <input
+                      type="text"
+                      class="form-control mb-2"
+                      id="So2ChuSo"
+                      placeholder="Nhập số có 2 chữ số (VD: 12, 44, 83)"
+                    />
+                    <button
+                      class="btn btn-outline-success mb-2 d-block mx-auto"
+                      type="submit"
+                      id="XKQ5"
+                    >
+                      Kết quả
+                    </button>
+                  </form>
+                  <div class="alert alert-success w-50 mx-auto" id="KQ5"></div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Link JS -->
+    <script src="/js/index.js"></script>
+  </body>
+</html>
